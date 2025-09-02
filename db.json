@@ -1,0 +1,2478 @@
+{
+  "Mobiles": [
+    {
+      "title": "Samsung Galaxy S23 Ultra (512GB)",
+      "brand": "Samsung",
+      "price": 50000,
+      "rating": 4.6,
+      "description": "6.8-inch Dynamic AMOLED display, 200MP camera, Snapdragon 8 Gen 2 chipset, 12GB RAM, 5000mAh battery, up to 45W fast charging.",
+      "image": "https://www.designinfo.in/wp-content/uploads/2024/08/71lD7eGdW-L._SL1500_-485x485-optimized.webp",
+      "expectedDelivery": "2025-07-11",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "TechEnthusiast",
+          "rating": 5,
+          "comment": "The camera quality is absolutely stunning! The 200MP sensor captures incredible detail."
+        },
+        {
+          "user": "MobileGuru",
+          "rating": 4,
+          "comment": "Great phone but quite expensive. Battery life could be better for this price range."
+        },
+        {
+          "user": "SamFan",
+          "rating": 5,
+          "comment": "Worth every penny! The display is breathtaking and performance is flawless."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "1"
+    },
+    {
+      "title": "Apple iPhone 14 Pro (128GB)",
+      "brand": "Apple",
+      "price": 130000,
+      "rating": 4.7,
+      "description": "6.1-inch Super Retina XDR OLED display, A16 Bionic chip, 48MP main camera, 6GB RAM, 3274mAh battery, iOS ecosystem.",
+      "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/mobile/l/8/r/-original-imaghxemnnnkd8bg.jpeg?q=90&crop=false",
+      "expectedDelivery": "2025-07-11",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "AppleLover",
+          "rating": 5,
+          "comment": "The dynamic island feature is revolutionary! iOS experience is as smooth as ever."
+        },
+        {
+          "user": "PhotographyBuff",
+          "rating": 4,
+          "comment": "Camera upgrade is significant but battery life could be improved."
+        },
+        {
+          "user": "TechCritic",
+          "rating": 4,
+          "comment": "Excellent build quality but the price hike is hard to justify."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "2"
+    },
+    {
+      "title": "OnePlus 11 (8GB RAM, 128GB)",
+      "brand": "OnePlus",
+      "price": 55000,
+      "rating": 4.5,
+      "description": "6.7-inch Fluid AMOLED display, Snapdragon 8 Gen 2, 50MP triple camera, 5000mAh battery, 100W fast charging.",
+      "image": "data:image/jpeg;base64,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",
+      "expectedDelivery": "2025-07-14",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "OnePlusFan",
+          "rating": 5,
+          "comment": "The charging speed is insane! Goes from 0 to 100% in just 25 minutes."
+        },
+        {
+          "user": "ValueBuyer",
+          "rating": 4,
+          "comment": "Best flagship killer in the market right now. OxygenOS is clean and fast."
+        },
+        {
+          "user": "CameraExpert",
+          "rating": 4,
+          "comment": "Great camera performance for the price, though low light could be better."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "3"
+    },
+    {
+      "title": "Google Pixel 7 Pro (12GB, 256GB)",
+      "brand": "Google",
+      "price": 70000,
+      "rating": 4.4,
+      "description": "6.7-inch QHD+ OLED display, Google Tensor G2 chip, 50MP triple camera with Magic Eraser, 5000mAh battery, Android 13.",
+      "image": "https://m.media-amazon.com/images/I/51f4A6Tr8zL.jpg",
+      "expectedDelivery": "2025-07-14",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "AndroidPurist",
+          "rating": 5,
+          "comment": "The clean Android experience is unmatched. Camera software is magical!"
+        },
+        {
+          "user": "PixelUser",
+          "rating": 4,
+          "comment": "Love the AI features but battery life could be better for heavy users."
+        },
+        {
+          "user": "TechReviewer",
+          "rating": 4,
+          "comment": "Best point-and-shoot camera on any smartphone right now."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "4"
+    },
+    {
+      "title": "Xiaomi Redmi Note 12 Pro (6GB, 128GB)",
+      "brand": "Xiaomi",
+      "price": 25000,
+      "rating": 4.2,
+      "description": "6.7-inch Full HD+ AMOLED display, MediaTek Dimensity 1080, 50MP quad camera, 5000mAh battery, 67W fast charging.",
+      "image": "data:image/jpeg;base64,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",
+      "expectedDelivery": "2025-07-11",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "BudgetBuyer",
+          "rating": 5,
+          "comment": "Unbelievable value for money! AMOLED display at this price is a steal."
+        },
+        {
+          "user": "MIUIHater",
+          "rating": 3,
+          "comment": "Hardware is great but MIUI has too many ads and bloatware."
+        },
+        {
+          "user": "CameraLover",
+          "rating": 4,
+          "comment": "Surprisingly good camera performance for the price range."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "5"
+    },
+    {
+      "title": "Vivo V27 Pro (8GB, 256GB)",
+      "brand": "Vivo",
+      "price": 35000,
+      "rating": 4.3,
+      "description": "6.7-inch AMOLED display, MediaTek Dimensity 8200, 50MP triple camera, 4600mAh battery, 66W FlashCharge.",
+      "image": "https://in-exstatic-vivofs.vivo.com/gdHFRinHEMrj3yPG/1677136564513/61700a6c726f389ef4ae2b1662ce6783.png",
+      "expectedDelivery": "2025-07-14",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "SelfieExpert",
+          "rating": 5,
+          "comment": "Best selfie camera in this price range! Skin tones look very natural."
+        },
+        {
+          "user": "PerformanceUser",
+          "rating": 4,
+          "comment": "Smooth performance for daily tasks, gaming is decent too."
+        },
+        {
+          "user": "DesignLover",
+          "rating": 5,
+          "comment": "The color-changing back panel is so unique and beautiful!"
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "6"
+    },
+    {
+      "title": "OPPO Reno8 Pro (8GB, 128GB)",
+      "brand": "OPPO",
+      "price": 30000,
+      "rating": 4.2,
+      "description": "6.7-inch AMOLED display, MediaTek Dimensity 8100, 50MP triple camera, 4500mAh battery, 80W SuperVOOC charging.",
+      "image": "https://images-cdn.ubuy.co.in/64c9cfe73d5515197f14677b-oppo-reno-8-pro-dual-sim-256gb-rom-8gb.jpg",
+      "expectedDelivery": "2025-07-14",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "ChargingLover",
+          "rating": 5,
+          "comment": "80W charging is a game changer! Phone charges fully while I shower."
+        },
+        {
+          "user": "Gamer123",
+          "rating": 4,
+          "comment": "Handles PUBG at high settings without any heating issues."
+        },
+        {
+          "user": "CameraCritic",
+          "rating": 3,
+          "comment": "Good camera hardware but software processing is too aggressive."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "7"
+    },
+    {
+      "title": "realme GT 2 (8GB, 128GB)",
+      "brand": "realme",
+      "price": 30000,
+      "rating": 4.1,
+      "description": "6.62-inch AMOLED display, Snapdragon 888+ chip, 50MP dual camera, 5000mAh battery, 65W fast charging.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3VQya1FkW7EIp888e3UnLpxmbSV6YYxevhfds5oURaFGROl1c1ViKWuRwd_x7aqEO2zQ&usqp=CAU",
+      "expectedDelivery": "2025-07-11",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "PowerUser",
+          "rating": 4,
+          "comment": "Flagship-level performance at mid-range price. Great for multitasking."
+        },
+        {
+          "user": "BatteryLife",
+          "rating": 5,
+          "comment": "Easily lasts a full day with heavy usage. Fast charging is a bonus."
+        },
+        {
+          "user": "UIExpert",
+          "rating": 3,
+          "comment": "Hardware is excellent but realme UI needs more polish."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "8"
+    },
+    {
+      "title": "Samsung Galaxy A54 (6GB, 128GB)",
+      "brand": "Samsung",
+      "price": 30000,
+      "rating": 4.3,
+      "description": "6.4-inch Super AMOLED display, Exynos 1380, 50MP triple camera, 5000mAh battery, 25W fast charging.",
+      "image": "https://m.media-amazon.com/images/I/71DjLEgCUYL.jpg",
+      "expectedDelivery": "2025-07-15",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "SamsungFan",
+          "rating": 4,
+          "comment": "Great AMOLED display as expected from Samsung. Good mid-range option."
+        },
+        {
+          "user": "CameraUser",
+          "rating": 4,
+          "comment": "Camera performance is good in daylight, struggles a bit in low light."
+        },
+        {
+          "user": "BatteryCritic",
+          "rating": 3,
+          "comment": "Battery life is decent but charging speed should be faster in 2023."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "9"
+    },
+    {
+      "title": "Motorola Edge 40 Neo (6GB, 128GB)",
+      "brand": "Motorola",
+      "price": 35000,
+      "rating": 4,
+      "description": "6.55-inch pOLED display, MediaTek Dimensity 7030, 50MP dual camera, 4400mAh battery, 68W fast charging.",
+      "image": "https://m.media-amazon.com/images/I/71P+JBEZ7fL._UF894,1000_QL80_.jpg",
+      "expectedDelivery": "2025-07-14",
+      "category": "Mobiles",
+      "reviews": [
+        {
+          "user": "StockAndroidFan",
+          "rating": 5,
+          "comment": "Clean Android experience with no bloatware. Rare to find these days."
+        },
+        {
+          "user": "DesignLover",
+          "rating": 4,
+          "comment": "Sleek design and comfortable to hold. Display colors are vibrant."
+        },
+        {
+          "user": "PerformanceUser",
+          "rating": 3,
+          "comment": "Good for daily use but not the best for heavy gaming."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "10"
+    },
+    {
+      "title": "Redmi K20Pro",
+      "brand": "Xiaomi",
+      "price": 25000,
+      "rating": 4,
+      "description": "The Redmi K20 Pro is a smartphone featuring a 6.39-inch AMOLED display, a Qualcomm Snapdragon 855 processor, a triple rear camera system (48MP+13MP+8MP), a 20MP pop-up front camera, and a 4000mAh battery. It is also known for its premium glass-and-metal build, Corning Gorilla Glass 5 protection, and a 3.5mm headphone jack. The device offers features like an in-display fingerprint sensor, fast charging, and high-quality audio playback. \n",
+      "image": "https://www.jiomart.com/images/product/original/rvhnuyc04f/hobbytronics-redmi-k20-k20-pro-9t-9t-pro-transparent-scratch-resistant-anti-fingerprint-with-bubble-proof-tempered-glass-with-installation-kit-18-x-10-x-2-cm-pack-of-2-product-images-orvhnuyc04f-p603552579-0-202308031049.jpg?im=Resize=(420,420)",
+      "expectedDelivery": "Today",
+      "category": "Mobiles",
+      "reviews": [],
+      "id": "65"
+    }
+  ],
+  "Laptops": [
+    {
+      "title": "Apple MacBook Air (M2, 13-inch, 2022)",
+      "brand": "Apple",
+      "price": 110000,
+      "rating": 4.7,
+      "description": "13-inch Retina display, Apple M2 chip with 8-core CPU, 8GB RAM, 256GB SSD, fanless design, up to 18 hours battery life.",
+      "image": "https://www.hoxtonmacs.co.uk/cdn/shop/files/apple-macbook-air-13-inch-macbook-air-13-inch-m2-silver-2022-fair-41944448467260.jpg?v=1688460993&width=1080",
+      "expectedDelivery": "2025-07-13",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "CreativePro",
+          "rating": 5,
+          "comment": "The M2 chip is incredibly powerful and efficient. Battery life is phenomenal."
+        },
+        {
+          "user": "StudentUser",
+          "rating": 5,
+          "comment": "Perfect for college - lightweight and lasts all day on a single charge."
+        },
+        {
+          "user": "TechCritic",
+          "rating": 4,
+          "comment": "Amazing machine but 8GB RAM might be limiting for power users."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "11"
+    },
+    {
+      "title": "Dell XPS 13 (Core i7, 16GB, 512GB)",
+      "brand": "Dell",
+      "price": 120000,
+      "rating": 4.5,
+      "description": "13.4-inch FHD+ InfinityEdge display, 11th Gen Intel Core i7, 16GB RAM, 512GB SSD, slim aluminum chassis.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoOQkENlXv8UzvbubinoZCLx8bUD3ErppX1g&s",
+      "expectedDelivery": "2025-07-11",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "BusinessUser",
+          "rating": 5,
+          "comment": "The best Windows ultrabook available. Build quality is exceptional."
+        },
+        {
+          "user": "DesignerPro",
+          "rating": 4,
+          "comment": "Nearly bezel-less display is gorgeous. Keyboard is comfortable for long typing sessions."
+        },
+        {
+          "user": "TechEnthusiast",
+          "rating": 4,
+          "comment": "Great performance but tends to get warm under heavy load."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "12"
+    },
+    {
+      "title": "HP Pavilion 15 (Ryzen 7, 16GB, 512GB)",
+      "brand": "HP",
+      "price": 70000,
+      "rating": 4.2,
+      "description": "15.6-inch Full HD display, AMD Ryzen 7 5700U, 16GB RAM, 512GB SSD, dual speakers and fast charging.",
+      "image": "https://m.media-amazon.com/images/I/81BAT5Op50L._UF1000,1000_QL80_.jpg",
+      "expectedDelivery": "2025-07-12",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "BudgetBuyer",
+          "rating": 5,
+          "comment": "Excellent value for money. Ryzen processor offers great performance."
+        },
+        {
+          "user": "StudentUser",
+          "rating": 4,
+          "comment": "Good all-rounder for studies and light gaming. Build quality is decent."
+        },
+        {
+          "user": "AudioUser",
+          "rating": 3,
+          "comment": "Speakers could be better. Performance is good for the price though."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "13"
+    },
+    {
+      "title": "Lenovo Legion 5 (RTX 3050, 16GB, 512GB)",
+      "brand": "Lenovo",
+      "price": 90000,
+      "rating": 4.6,
+      "description": "15.6-inch FHD IPS display (165Hz), Intel Core i5, NVIDIA GeForce RTX 3050, 16GB RAM, 512GB SSD, RGB keyboard.",
+      "image": "https://m.media-amazon.com/images/I/61Er61SxBhL._UF1000,1000_QL80_.jpg",
+      "expectedDelivery": "2025-07-12",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "GamerPro",
+          "rating": 5,
+          "comment": "Handles all modern games at high settings. The 165Hz display is buttery smooth."
+        },
+        {
+          "user": "ContentCreator",
+          "rating": 4,
+          "comment": "Great for video editing and 3D work. Cooling system works well under load."
+        },
+        {
+          "user": "PortabilityUser",
+          "rating": 3,
+          "comment": "Performance is excellent but it's quite heavy to carry around."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "14"
+    },
+    {
+      "title": "ASUS ROG Zephyrus G14 (Ryzen 9, RTX 3060, 1TB)",
+      "brand": "ASUS",
+      "price": 150000,
+      "rating": 4.8,
+      "description": "14-inch QHD display, AMD Ryzen 9 5900HS, NVIDIA GeForce RTX 3060, 16GB RAM, 1TB SSD, AniMe Matrix LED lid.",
+      "image": "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/274253_0_xton3q.png?tr=w-600",
+      "expectedDelivery": "2025-07-15",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "PowerUser",
+          "rating": 5,
+          "comment": "Unbelievable power in such a compact form factor. The LED lid is a cool feature."
+        },
+        {
+          "user": "TravelGamer",
+          "rating": 5,
+          "comment": "Perfect balance of portability and performance. Battery life is decent for a gaming laptop."
+        },
+        {
+          "user": "DesignCritic",
+          "rating": 4,
+          "comment": "Almost perfect, but the lack of webcam is disappointing in 2023."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "15"
+    },
+    {
+      "title": "Acer Aspire 5 (Core i5, 8GB, 512GB)",
+      "brand": "Acer",
+      "price": 45000,
+      "rating": 4.1,
+      "description": "15.6-inch Full HD display, Intel Core i5 11th Gen, 8GB RAM, 512GB SSD, aluminum top cover.",
+      "image": "https://m.media-amazon.com/images/I/61s-dofl3DL._UF1000,1000_QL80_.jpg",
+      "expectedDelivery": "2025-07-12",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "FirstTimeBuyer",
+          "rating": 5,
+          "comment": "Great entry-level laptop for everyday tasks. SSD makes it feel fast."
+        },
+        {
+          "user": "StudentUser",
+          "rating": 4,
+          "comment": "Good for online classes and basic productivity. Build quality is better than expected."
+        },
+        {
+          "user": "Multitasker",
+          "rating": 3,
+          "comment": "8GB RAM feels limiting when having many browser tabs open."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "16"
+    },
+    {
+      "title": "Samsung Galaxy Book3 (15.6\", Core i7, 16GB, 512GB)",
+      "brand": "Samsung",
+      "price": 100000,
+      "rating": 4.4,
+      "description": "15.6-inch Full HD AMOLED display, 12th Gen Intel Core i7, 16GB RAM, 512GB SSD, preloaded with MS Office.",
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/in/feature/164430587/in-feature-immerse-yourself-in-dynamic-sound-535542424?$FB_TYPE_A_MO_JPG$",
+      "expectedDelivery": "2025-07-11",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "DisplayLover",
+          "rating": 5,
+          "comment": "The AMOLED display is absolutely stunning with perfect blacks."
+        },
+        {
+          "user": "BusinessUser",
+          "rating": 4,
+          "comment": "Great for presentations and office work. Included MS Office is a nice bonus."
+        },
+        {
+          "user": "BatteryCritic",
+          "rating": 3,
+          "comment": "Beautiful screen but battery life suffers because of it."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "17"
+    },
+    {
+      "title": "Lenovo IdeaPad Slim 3 (Core i3, 8GB, 256GB)",
+      "brand": "Lenovo",
+      "price": 40000,
+      "rating": 4,
+      "description": "15.6-inch HD display, Intel Core i3 11th Gen, 8GB RAM, 256GB SSD, fingerprint reader.",
+      "image": "https://m.media-amazon.com/images/I/51S+BC5sH7L.jpg",
+      "expectedDelivery": "2025-07-14",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "BudgetBuyer",
+          "rating": 4,
+          "comment": "Surprisingly good for basic tasks. Fingerprint reader is a nice security feature."
+        },
+        {
+          "user": "StudentUser",
+          "rating": 3,
+          "comment": "Gets the job done but display resolution could be better."
+        },
+        {
+          "user": "FirstTimeUser",
+          "rating": 4,
+          "comment": "Perfect for my needs - browsing, emails and document work."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "18"
+    },
+    {
+      "title": "Apple MacBook Pro (M1 Pro, 16-inch, 2021)",
+      "brand": "Apple",
+      "price": 190000,
+      "rating": 4.8,
+      "description": "16-inch Liquid Retina XDR display, Apple M1 Pro chip, 16GB RAM, 512GB SSD, up to 21 hours battery life.",
+      "image": "data:image/jpeg;base64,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",
+      "expectedDelivery": "2025-07-13",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "CreativePro",
+          "rating": 5,
+          "comment": "The best laptop I've ever used. Handles 4K video editing like a champ."
+        },
+        {
+          "user": "DeveloperUser",
+          "rating": 5,
+          "comment": "M1 Pro chip is a beast for coding and compiling. Silent operation even under load."
+        },
+        {
+          "user": "PriceConscious",
+          "rating": 4,
+          "comment": "Absolutely amazing but very expensive. Only worth it if you really need the power."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "19"
+    },
+    {
+      "title": "ASUS VivoBook 14 (Intel Core i5, 8GB, 512GB)",
+      "brand": "ASUS",
+      "price": 50000,
+      "rating": 4.2,
+      "description": "14-inch Full HD display, Intel Core i5 10th Gen, 8GB RAM, 512GB SSD, backlit keyboard.",
+      "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/computer/i/1/t/x1404va-nk521ws-thin-and-light-laptop-asus-original-imah3smweyjzjzfg.jpeg?q=90&crop=false",
+      "expectedDelivery": "2025-07-13",
+      "category": "Laptops",
+      "reviews": [
+        {
+          "user": "PortableUser",
+          "rating": 4,
+          "comment": "Lightweight and easy to carry. Backlit keyboard is useful in low light."
+        },
+        {
+          "user": "StudentUser",
+          "rating": 4,
+          "comment": "Good balance of performance and portability for college use."
+        },
+        {
+          "user": "UpgradeUser",
+          "rating": 3,
+          "comment": "RAM is soldered so can't be upgraded later. Should have gone for 16GB model."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "id": "20"
+    }
+  ],
+  "TVs": [
+    {
+      "id": "21",
+      "title": "Samsung 55-inch 4K Crystal UHD Smart TV",
+      "brand": "Samsung",
+      "price": 70000,
+      "rating": 4.6,
+      "description": "55-inch Crystal 4K UHD display, HDR10+, PurColor, Smart TV with built-in streaming apps, Dolby Digital Plus.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/5490302/pexels-photo-5490302.jpeg",
+      "reviews": [
+        {
+          "user": "MovieBuff",
+          "rating": 5,
+          "comment": "Picture quality is amazing for the price. Colors really pop with HDR content."
+        },
+        {
+          "user": "SmartHomeUser",
+          "rating": 4,
+          "comment": "Tizen OS works smoothly. Easy to connect with other smart devices."
+        },
+        {
+          "user": "SportsFan",
+          "rating": 4,
+          "comment": "Great for watching sports - fast motion looks smooth with minimal blur."
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Sony Bravia 65-inch OLED 4K TV",
+      "brand": "Sony",
+      "price": 200000,
+      "rating": 4.8,
+      "description": "65-inch OLED panel with 4K HDR, Cognitive Processor XR, Triluminos Pro, Acoustic Surface Audio, Google TV built-in.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/7031870/pexels-photo-7031870.jpeg",
+      "reviews": [
+        {
+          "user": "HomeTheaterEnthusiast",
+          "rating": 5,
+          "comment": "The best picture quality I've ever seen. Perfect blacks and infinite contrast."
+        },
+        {
+          "user": "AudioPhile",
+          "rating": 5,
+          "comment": "The Acoustic Surface Audio is revolutionary - sound comes directly from the screen!"
+        },
+        {
+          "user": "PriceConscious",
+          "rating": 4,
+          "comment": "Expensive but worth it if you want the absolute best TV technology."
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "LG 50-inch NanoCell 4K Smart TV",
+      "brand": "LG",
+      "price": 60000,
+      "rating": 4.5,
+      "description": "50-inch NanoCell display with 4K resolution, α7 Gen5 AI processor, ThinQ AI, webOS smart platform, Dolby Vision IQ.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/9069363/pexels-photo-9069363.jpeg",
+      "reviews": [
+        {
+          "user": "TechEnthusiast",
+          "rating": 5,
+          "comment": "NanoCell technology provides excellent color accuracy. Great alternative to OLED."
+        },
+        {
+          "user": "StreamingUser",
+          "rating": 4,
+          "comment": "webOS is the best smart TV platform - intuitive and fast."
+        },
+        {
+          "user": "GamingUser",
+          "rating": 5,
+          "comment": "Low input lag makes this perfect for next-gen gaming consoles."
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Samsung 32-inch HD LED Smart TV",
+      "brand": "Samsung",
+      "price": 20000,
+      "rating": 4.3,
+      "description": "32-inch HD ready display, PurColor, Mega Contrast, Smart Hub, works with Alexa.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/6557551/pexels-photo-6557551.jpeg",
+      "reviews": [
+        {
+          "user": "BedroomUser",
+          "rating": 5,
+          "comment": "Perfect size and quality for a bedroom TV. Smart features work well."
+        },
+        {
+          "user": "BudgetBuyer",
+          "rating": 4,
+          "comment": "Great value for money. Picture is decent for HD content."
+        },
+        {
+          "user": "GamingUser",
+          "rating": 3,
+          "comment": "Works fine for casual viewing but not ideal for gaming due to response time."
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Panasonic 43-inch LED 4K Smart TV",
+      "brand": "Panasonic",
+      "price": 40000,
+      "rating": 4.4,
+      "description": "43-inch LED 4K UHD display, HDR10, Smart features, Vivid Digital Pro, multiple HDMI ports.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/7546551/pexels-photo-7546551.jpeg",
+      "reviews": [
+        {
+          "user": "ReliabilityUser",
+          "rating": 5,
+          "comment": "Panasonic quality is unmatched. This TV has been working flawlessly for years."
+        },
+        {
+          "user": "SmallSpaceUser",
+          "rating": 4,
+          "comment": "Perfect size for my apartment. 4K makes a noticeable difference even at this size."
+        },
+        {
+          "user": "SmartTVUser",
+          "rating": 3,
+          "comment": "Smart features are basic compared to Samsung or LG, but picture quality is good."
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Mi 55-inch 4K Android LED TV",
+      "brand": "Mi",
+      "price": 50000,
+      "rating": 4.2,
+      "description": "55-inch 4K Ultra HD LED display, Android TV 11, PatchWall with Netflix and Prime Video, DTS-HD.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/6970070/pexels-photo-6970070.jpeg",
+      "reviews": [
+        {
+          "user": "ValueBuyer",
+          "rating": 5,
+          "comment": "Unbeatable price for a 55-inch 4K Android TV. Picture quality exceeds expectations."
+        },
+        {
+          "user": "StreamingUser",
+          "rating": 4,
+          "comment": "Android TV gives access to all streaming apps. Google Assistant works well."
+        },
+        {
+          "user": "BuildQuality",
+          "rating": 3,
+          "comment": "Picture is great but the plastic body feels a bit cheap compared to premium brands."
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Sony 43-inch Full HD LED TV",
+      "brand": "Sony",
+      "price": 35000,
+      "rating": 4.3,
+      "description": "43-inch Full HD LED display, X-Reality PRO, Triluminos Display, Smart TV with Google Assistant.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/7745978/pexels-photo-7745978.jpeg",
+      "reviews": [
+        {
+          "user": "PictureQuality",
+          "rating": 5,
+          "comment": "Sony's image processing is the best. Even HD content looks upscaled and sharp."
+        },
+        {
+          "user": "ReliabilityUser",
+          "rating": 5,
+          "comment": "Sony TVs last forever. My previous one worked for 10+ years without issues."
+        },
+        {
+          "user": "SmartTVUser",
+          "rating": 3,
+          "comment": "Wish it was 4K at this price, but picture quality is excellent for Full HD."
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "title": "LG 75-inch Ultra HD Smart TV",
+      "brand": "LG",
+      "price": 250000,
+      "rating": 4.7,
+      "description": "75-inch 4K Ultra HD display, AI ThinQ, 120Hz refresh, webOS, Harman/Kardon speakers.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/7614416/pexels-photo-7614416.jpeg",
+      "reviews": [
+        {
+          "user": "HomeTheaterUser",
+          "rating": 5,
+          "comment": "Massive screen with stunning picture quality. Perfect for movie nights."
+        },
+        {
+          "user": "GamingEnthusiast",
+          "rating": 5,
+          "comment": "120Hz refresh rate and HDMI 2.1 make this ideal for PS5 and Xbox Series X."
+        },
+        {
+          "user": "SpaceConscious",
+          "rating": 4,
+          "comment": "Make sure you have enough wall space - this TV is enormous!"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "title": "Sony 85-inch Bravia 4K Smart TV",
+      "brand": "Sony",
+      "price": 350000,
+      "rating": 4.8,
+      "description": "85-inch 4K HDR display, X1 Ultimate processor, Acoustic Multi-Audio, Android TV, Dolby Atmos.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/7546592/pexels-photo-7546592.jpeg",
+      "reviews": [
+        {
+          "user": "HomeCinemaUser",
+          "rating": 5,
+          "comment": "This is basically a home theater. The size and picture quality are jaw-dropping."
+        },
+        {
+          "user": "AudioPhile",
+          "rating": 5,
+          "comment": "The Acoustic Multi-Audio system makes dialogue crystal clear without a soundbar."
+        },
+        {
+          "user": "BudgetConscious",
+          "rating": 4,
+          "comment": "Extremely expensive but you're paying for the absolute best home viewing experience."
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "title": "Samsung The Frame 50-inch 4K Art TV",
+      "brand": "Samsung",
+      "price": 80000,
+      "rating": 4.6,
+      "description": "50-inch QLED 4K display, The Frame design with art mode, Quantum HDR, Smart TV, No-gap wall mount included.",
+      "category": "TVs",
+      "image": "https://images.pexels.com/photos/7546592/pexels-photo-7546592.jpeg",
+      "reviews": [
+        {
+          "user": "InteriorDesigner",
+          "rating": 5,
+          "comment": "Blends perfectly with home decor in art mode. Guests often don't realize it's a TV!"
+        },
+        {
+          "user": "ArtLover",
+          "rating": 5,
+          "comment": "The art store has thousands of artworks to display. Changes the whole feel of my living room."
+        },
+        {
+          "user": "ValueUser",
+          "rating": 4,
+          "comment": "You pay a premium for the design, but the picture quality is also excellent."
+        }
+      ]
+    }
+  ],
+  "ACs": [
+    {
+      "id": "31",
+      "title": "LG 1.5 Ton 5-Star Inverter Split AC",
+      "brand": "LG",
+      "price": 55000,
+      "rating": 4.5,
+      "description": "1.5 Ton capacity, 5-star rating, Inverter compressor, Ocean Black Protection, silent mode, 100% copper condenser.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/11363688/pexels-photo-11363688.jpeg",
+      "reviews": [
+        {
+          "user": "PowerSaver",
+          "rating": 5,
+          "comment": "Electricity bills have reduced significantly compared to my old non-inverter AC."
+        },
+        {
+          "user": "HotClimateUser",
+          "rating": 5,
+          "comment": "Cools my large bedroom quickly even in 45°C summer. Very quiet operation."
+        },
+        {
+          "user": "InstallationUser",
+          "rating": 4,
+          "comment": "Great performance but installation took longer than expected."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "32",
+      "title": "Voltas 1.5 Ton 3-Star Split AC",
+      "brand": "Voltas",
+      "price": 35000,
+      "rating": 4.2,
+      "description": "1.5 Ton capacity, 3-star rating, Stabilizer-free operation, Copper condenser, ISEER 3.46.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/6588592/pexels-photo-6588592.jpeg",
+      "reviews": [
+        {
+          "user": "BudgetBuyer",
+          "rating": 5,
+          "comment": "Best value AC in this capacity. Cools efficiently and Voltas service is reliable."
+        },
+        {
+          "user": "FirstTimeUser",
+          "rating": 4,
+          "comment": "Easy to use and maintain. Remote control is simple and intuitive."
+        },
+        {
+          "user": "PowerUser",
+          "rating": 3,
+          "comment": "Good for moderate climates but struggles a bit in extreme heat waves."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "33",
+      "title": "Daikin 1.5 Ton 5-Star Inverter Split AC",
+      "brand": "Daikin",
+      "price": 60000,
+      "rating": 4.6,
+      "description": "1.5 Ton capacity, 5-star rating, Inverter compressor, PM 2.5 filter, Econo mode, R32 refrigerant.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/16592625/pexels-photo-16592625.jpeg",
+      "reviews": [
+        {
+          "user": "PremiumBuyer",
+          "rating": 5,
+          "comment": "Daikin's build quality is exceptional. The PM 2.5 filter makes a noticeable difference in air quality."
+        },
+        {
+          "user": "TechSavvy",
+          "rating": 5,
+          "comment": "Most energy efficient AC I've owned. Econo mode maintains temperature perfectly."
+        },
+        {
+          "user": "PriceConscious",
+          "rating": 4,
+          "comment": "Expensive but worth it for the quality and efficiency."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "34",
+      "title": "Blue Star 1.5 Ton 4-Star Split AC",
+      "brand": "Blue Star",
+      "price": 50000,
+      "rating": 4.4,
+      "description": "1.5 Ton capacity, 4-star rating, Penta sensor, Turbo mode, anti-corrosive Bluefin technology.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/7614543/pexels-photo-7614543.jpeg",
+      "reviews": [
+        {
+          "user": "CommercialUser",
+          "rating": 5,
+          "comment": "Used in my office space - cools evenly and handles frequent on/off cycles well."
+        },
+        {
+          "user": "HotClimateUser",
+          "rating": 4,
+          "comment": "Turbo mode is great for quick cooling when coming home on a hot day."
+        },
+        {
+          "user": "CoastalUser",
+          "rating": 5,
+          "comment": "Bluefin technology is perfect for coastal areas - no corrosion issues."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "35",
+      "title": "Hitachi 1.5 Ton 5-Star Inverter Split AC",
+      "brand": "Hitachi",
+      "price": 50000,
+      "rating": 4.5,
+      "description": "1.5 Ton capacity, 5-star rating, 3D Airflow, auto climate technology, anti-bacterial filter.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/2539462/pexels-photo-2539462.jpeg",
+      "reviews": [
+        {
+          "user": "AllergySufferer",
+          "rating": 5,
+          "comment": "The anti-bacterial filter has reduced my allergy symptoms significantly."
+        },
+        {
+          "user": "LargeRoomUser",
+          "rating": 5,
+          "comment": "3D airflow distributes cool air evenly across my large living room."
+        },
+        {
+          "user": "AutoModeUser",
+          "rating": 4,
+          "comment": "Auto climate technology maintains perfect temperature without manual adjustments."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "36",
+      "title": "Voltas 1 Ton 3-Star Split AC",
+      "brand": "Voltas",
+      "price": 30000,
+      "rating": 4.1,
+      "description": "1 Ton capacity, 3-star rating, Copper condenser, eco-friendly refrigerant, rust-proof base.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/11363688/pexels-photo-11363688.jpeg",
+      "reviews": [
+        {
+          "user": "SmallRoomUser",
+          "rating": 5,
+          "comment": "Perfect for my 120 sq ft bedroom. Cools quickly and efficiently."
+        },
+        {
+          "user": "BudgetBuyer",
+          "rating": 4,
+          "comment": "Great value AC for small spaces. Voltas service network is extensive."
+        },
+        {
+          "user": "PowerUser",
+          "rating": 3,
+          "comment": "Adequate for small rooms but struggles in larger spaces or extreme heat."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-13"
+    },
+    {
+      "id": "37",
+      "title": "Carrier 2 Ton 5-Star Split AC",
+      "brand": "Carrier",
+      "price": 50000,
+      "rating": 4.3,
+      "description": "2 Ton capacity, 5-star rating, Advanced air-purifying filter, 4D airflow design, stable performance.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/6588592/pexels-photo-6588592.jpeg",
+      "reviews": [
+        {
+          "user": "LargeSpaceUser",
+          "rating": 5,
+          "comment": "Finally an AC that can properly cool my 300 sq ft living area."
+        },
+        {
+          "user": "AirQualityUser",
+          "rating": 4,
+          "comment": "The air purifying filter makes a noticeable difference in indoor air quality."
+        },
+        {
+          "user": "InstallationUser",
+          "rating": 3,
+          "comment": "Great performance but installation crew wasn't very professional."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-13"
+    },
+    {
+      "id": "38",
+      "title": "Daikin 1 Ton 5-Star Inverter Split AC",
+      "brand": "Daikin",
+      "price": 40000,
+      "rating": 4.4,
+      "description": "1 Ton capacity, 5-star rating, Inverter compressor, Power Chill operation, Coanda airflow.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/16592625/pexels-photo-16592625.jpeg",
+      "reviews": [
+        {
+          "user": "BedroomUser",
+          "rating": 5,
+          "comment": "Super silent operation perfect for bedroom use. Power chill cools the room in minutes."
+        },
+        {
+          "user": "EnergySaver",
+          "rating": 5,
+          "comment": "My electricity bill is 30% lower compared to my old 3-star AC."
+        },
+        {
+          "user": "TechLover",
+          "rating": 4,
+          "comment": "Coanda airflow technology prevents direct cold air blast - very comfortable."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "39",
+      "title": "LG 1 Ton 3-Star Split AC",
+      "brand": "LG",
+      "price": 35000,
+      "rating": 4.2,
+      "description": "1 Ton capacity, 3-star rating, Dynamic cooling, Ocean Black Protection, low refrigerant detection.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/7614543/pexels-photo-7614543.jpeg",
+      "reviews": [
+        {
+          "user": "ReliabilityUser",
+          "rating": 5,
+          "comment": "LG products last forever. My previous LG AC worked for 8 years without issues."
+        },
+        {
+          "user": "SmallHomeUser",
+          "rating": 4,
+          "comment": "Perfect for my compact apartment. Cools quickly and maintains temperature well."
+        },
+        {
+          "user": "FeatureLover",
+          "rating": 3,
+          "comment": "Basic model but gets the job done. Wish it had more smart features."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "40",
+      "title": "Kelvinator 1.5 Ton 5-Star Split AC",
+      "brand": "Kelvinator",
+      "price": 45000,
+      "rating": 4,
+      "description": "1.5 Ton capacity, 5-star rating, Copper condenser, turbo cool, voltage variation protection.",
+      "category": "ACs",
+      "image": "https://images.pexels.com/photos/2539462/pexels-photo-2539462.jpeg",
+      "reviews": [
+        {
+          "user": "ValueBuyer",
+          "rating": 4,
+          "comment": "Good performance for the price. 5-star rating helps save on electricity bills."
+        },
+        {
+          "user": "VoltageFluctuation",
+          "rating": 5,
+          "comment": "Handles voltage fluctuations in my area much better than previous ACs I've owned."
+        },
+        {
+          "user": "AfterSales",
+          "rating": 3,
+          "comment": "Product is good but after-sales service could be improved."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    }
+  ],
+  "Electronics": [
+    {
+      "id": "41",
+      "title": "LG 260L Double-Door Frost Free Refrigerator",
+      "brand": "LG",
+      "price": 35000,
+      "rating": 4.4,
+      "description": "260L capacity, Double door, Frost-free, stabilizer-free, smart inverter compressor, door alarm.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/2343467/pexels-photo-2343467.jpeg",
+      "reviews": [
+        {
+          "user": "FamilyUser",
+          "rating": 5,
+          "comment": "Perfect size for our family of four. The smart inverter saves a lot on electricity."
+        },
+        {
+          "user": "FeatureLover",
+          "rating": 4,
+          "comment": "Love the door alarm feature that beeps if left open. Spacious vegetable crisper."
+        },
+        {
+          "user": "DesignCritic",
+          "rating": 4,
+          "comment": "Sleek design but fingerprint marks are quite visible on the glossy finish."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "42",
+      "title": "Samsung 230L Single-Door Refrigerator",
+      "brand": "Samsung",
+      "price": 25000,
+      "rating": 4.2,
+      "description": "230L capacity, Single door, Convertible mode, energy-efficient compressor, spill-proof toughened glass shelves.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/2079698/pexels-photo-2079698.jpeg",
+      "reviews": [
+        {
+          "user": "BachelorUser",
+          "rating": 5,
+          "comment": "Ideal for singles or couples. Convertible feature is great when I need extra freezer space."
+        },
+        {
+          "user": "BudgetBuyer",
+          "rating": 4,
+          "comment": "Good value for money. Spill-proof shelves are very practical."
+        },
+        {
+          "user": "NoiseSensitive",
+          "rating": 3,
+          "comment": "Works well but compressor is a bit noisy compared to inverter models."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-13"
+    },
+    {
+      "id": "43",
+      "title": "Whirlpool 200L Direct-Cool Refrigerator",
+      "brand": "Whirlpool",
+      "price": 20000,
+      "rating": 4,
+      "description": "200L capacity, Single door, Direct-cool, 5-level moisture retention, microblock technology, large vegetable tray.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/4058699/pexels-photo-4058699.jpeg",
+      "reviews": [
+        {
+          "user": "FirstTimeBuyer",
+          "rating": 5,
+          "comment": "Simple and reliable. Vegetables stay fresh longer thanks to the moisture control."
+        },
+        {
+          "user": "SmallHomeUser",
+          "rating": 4,
+          "comment": "Compact yet spacious enough for my small kitchen. Very energy efficient."
+        },
+        {
+          "user": "FeatureLover",
+          "rating": 3,
+          "comment": "Basic model but gets the job done. Needs manual defrosting occasionally."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    },
+    {
+      "id": "44",
+      "title": "LG 7kg Front-Load Washing Machine",
+      "brand": "LG",
+      "price": 30000,
+      "rating": 4.5,
+      "description": "7kg capacity, Front load, 6 motion technology, direct drive motor, 1200 RPM, digital inverter technology.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/213162/pexels-photo-213162.jpeg",
+      "reviews": [
+        {
+          "user": "LargeFamily",
+          "rating": 5,
+          "comment": "Handles our family's weekly laundry with ease. Very gentle on clothes."
+        },
+        {
+          "user": "WaterSaver",
+          "rating": 5,
+          "comment": "Uses significantly less water than my old top-load machine. Clothes come out cleaner too."
+        },
+        {
+          "user": "NoiseSensitive",
+          "rating": 4,
+          "comment": "Almost silent operation except during spin cycle. Very impressed with the build quality."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-12"
+    },
+    {
+      "id": "45",
+      "title": "IFB 6kg Front-Load Washing Machine",
+      "brand": "IFB",
+      "price": 25000,
+      "rating": 4.3,
+      "description": "6kg capacity, Front load, Crescent Moon drum, inbuilt heater for water, 900 RPM, anti-allergen program.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/213162/pexels-photo-213162.jpeg",
+      "reviews": [
+        {
+          "user": "AllergySufferer",
+          "rating": 5,
+          "comment": "The anti-allergen program has made a huge difference for my family's skin allergies."
+        },
+        {
+          "user": "FeatureLover",
+          "rating": 4,
+          "comment": "Inbuilt heater is great for sanitizing clothes. Crescent moon drum prevents fabric damage."
+        },
+        {
+          "user": "CapacityUser",
+          "rating": 3,
+          "comment": "Sometimes wish I had gone for the 7kg model for bulky items like blankets."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "46",
+      "title": "Bosch 7kg Inverter Washing Machine",
+      "brand": "Bosch",
+      "price": 35000,
+      "rating": 4.6,
+      "description": "7kg capacity, Front load, EcoSilence Drive, 1200 RPM, 15 wash programs, VarioDrum technology.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/213162/pexels-photo-213162.jpeg",
+      "reviews": [
+        {
+          "user": "PremiumBuyer",
+          "rating": 5,
+          "comment": "German engineering at its best. The quietest and most efficient washer I've owned."
+        },
+        {
+          "user": "LargeFamily",
+          "rating": 5,
+          "comment": "Handles heavy loads easily. The variodrum cleans well without damaging fabrics."
+        },
+        {
+          "user": "TechLover",
+          "rating": 4,
+          "comment": "15 programs might be overkill but I appreciate the customization options."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    },
+    {
+      "id": "47",
+      "title": "Panasonic 20L Convection Microwave Oven",
+      "brand": "Panasonic",
+      "price": 8000,
+      "rating": 4.4,
+      "description": "20L capacity, Convection mode, 1024W heating, LED display, automatic menus, stainless steel cavity.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/213162/pexels-photo-213162.jpeg",
+      "reviews": [
+        {
+          "user": "BakingEnthusiast",
+          "rating": 5,
+          "comment": "The convection feature lets me bake cakes and cookies perfectly!"
+        },
+        {
+          "user": "SmallKitchen",
+          "rating": 5,
+          "comment": "Compact yet powerful. Reheats, bakes and grills - does everything I need."
+        },
+        {
+          "user": "TechUser",
+          "rating": 4,
+          "comment": "Automatic menus take the guesswork out of cooking different dishes."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "48",
+      "title": "IFB 20L Solo Microwave Oven",
+      "brand": "IFB",
+      "price": 6000,
+      "rating": 4.2,
+      "description": "20L capacity, Solo microwave, 700W, mechanical control, 2-track antenna for uniform heating, child lock.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/213162/pexels-photo-213162.jpeg",
+      "reviews": [
+        {
+          "user": "StudentUser",
+          "rating": 5,
+          "comment": "Perfect for my hostel room. Heats food evenly and quickly."
+        },
+        {
+          "user": "BudgetBuyer",
+          "rating": 4,
+          "comment": "Simple and reliable. The child lock gives me peace of mind with kids around."
+        },
+        {
+          "user": "FeatureLover",
+          "rating": 3,
+          "comment": "Basic model but gets the job done. Wish it had digital controls."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "49",
+      "title": "Havells 2000W Room Heater",
+      "brand": "Havells",
+      "price": 4000,
+      "rating": 4.3,
+      "description": "2000W heat output, PTC heating element, fan operation, tip-over switch, overheat protection.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/3230214/pexels-photo-3230214.jpeg",
+      "reviews": [
+        {
+          "user": "WinterUser",
+          "rating": 5,
+          "comment": "Heats up my medium-sized bedroom in just 5 minutes. Very effective."
+        },
+        {
+          "user": "SafetyConscious",
+          "rating": 5,
+          "comment": "The tip-over switch gives me confidence to use it around my pets."
+        },
+        {
+          "user": "PowerUser",
+          "rating": 3,
+          "comment": "Effective but consumes a lot of electricity at 2000W setting."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-12"
+    },
+    {
+      "id": "50",
+      "title": "Philips 750W Mixer Grinder",
+      "brand": "Philips",
+      "price": 3500,
+      "rating": 4.1,
+      "description": "750W motor, 3 stainless steel jars (liquidizing, multi-purpose, chutney), push-button cover, anti-skid feet.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/3230214/pexels-photo-3230214.jpeg",
+      "reviews": [
+        {
+          "user": "HomeChef",
+          "rating": 5,
+          "comment": "Handles everything from dry spices to smooth batter with ease. Very powerful."
+        },
+        {
+          "user": "NoiseSensitive",
+          "rating": 3,
+          "comment": "Works great but quite loud at full power."
+        },
+        {
+          "user": "DurabilityUser",
+          "rating": 5,
+          "comment": "Had my previous Philips mixer for 8 years. Expecting similar longevity from this one."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-13"
+    },
+    {
+      "id": "51",
+      "title": "Voltas 70L Desert Air Cooler",
+      "brand": "Voltas",
+      "price": 15000,
+      "rating": 4,
+      "description": "70L capacity, Desert cooler, honeycomb pads, ice chamber, 3 speed fan, remote control.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/3230214/pexels-photo-3230214.jpeg",
+      "reviews": [
+        {
+          "user": "DryClimateUser",
+          "rating": 5,
+          "comment": "A lifesaver in Rajasthan summers. Cools my large living room effectively."
+        },
+        {
+          "user": "FeatureLover",
+          "rating": 4,
+          "comment": "Remote control is convenient. Honeycomb pads improve cooling efficiency."
+        },
+        {
+          "user": "MaintenanceUser",
+          "rating": 3,
+          "comment": "Works great but requires regular cleaning to prevent algae growth in water."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    },
+    {
+      "id": "52",
+      "title": "Bajaj 750W Mixer Grinder",
+      "brand": "Bajaj",
+      "price": 3000,
+      "rating": 3.9,
+      "description": "750W motor, 3 jars (liquidizing, grinding, chutney), stainless steel blades, multi-speed control.",
+      "category": "Electronic Appliances",
+      "image": "https://images.pexels.com/photos/3230214/pexels-photo-3230214.jpeg",
+      "reviews": [
+        {
+          "user": "BudgetBuyer",
+          "rating": 5,
+          "comment": "Unbeatable value for money. Has been working perfectly for 2 years now."
+        },
+        {
+          "user": "SmallFamily",
+          "rating": 4,
+          "comment": "Perfect for everyday grinding needs. Jars are a good size for our family of three."
+        },
+        {
+          "user": "PowerUser",
+          "rating": 3,
+          "comment": "Struggles a bit with very hard spices or large quantities."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    }
+  ],
+  "Clothing": [
+    {
+      "id": "53",
+      "title": "Levi's Men's 511 Slim Fit Jeans",
+      "brand": "Levi's",
+      "price": 2000,
+      "rating": 4.5,
+      "description": "Slim fit jeans with 5-pocket styling, stretch cotton denim for comfort, zip fly, multiple washes available.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/3768005/pexels-photo-3768005.jpeg",
+      "reviews": [
+        {
+          "user": "DenimLover",
+          "rating": 5,
+          "comment": "Perfect fit right out of the box. The stretch material makes them super comfortable."
+        },
+        {
+          "user": "QualityBuyer",
+          "rating": 5,
+          "comment": "Levi's quality is unmatched. These jeans last for years without fading or tearing."
+        },
+        {
+          "user": "FitCritic",
+          "rating": 4,
+          "comment": "Great jeans but size runs slightly small. Recommend going one size up."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "54",
+      "title": "United Colors of Benetton Men's Polo T-Shirt",
+      "brand": "United Colors of Benetton",
+      "price": 1200,
+      "rating": 4.4,
+      "description": "Classic cotton polo T-shirt, regular fit, ribbed collar, short sleeves, solid colors and stripes.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/1884579/pexels-photo-1884579.jpeg",
+      "reviews": [
+        {
+          "user": "OfficeWearUser",
+          "rating": 5,
+          "comment": "Perfect for business casual. The fabric is soft yet holds its shape well after washes."
+        },
+        {
+          "user": "ColorLover",
+          "rating": 4,
+          "comment": "Vibrant colors that don't fade easily. Collar stays crisp after multiple washes."
+        },
+        {
+          "user": "FitUser",
+          "rating": 4,
+          "comment": "True to size. Regular fit is comfortable without being too loose."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "55",
+      "title": "Peter England Men's Formal Shirt",
+      "brand": "Peter England",
+      "price": 1500,
+      "rating": 4.3,
+      "description": "100% cotton formal shirt, regular fit, full sleeves, spread collar, available in solid and checks.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/1020370/pexels-photo-1020370.jpeg",
+      "reviews": [
+        {
+          "user": "CorporateUser",
+          "rating": 5,
+          "comment": "My go-to brand for office shirts. The cotton is breathable and stays crisp all day."
+        },
+        {
+          "user": "ValueBuyer",
+          "rating": 4,
+          "comment": "Excellent quality for the price. Comparable to more expensive brands."
+        },
+        {
+          "user": "FitCritic",
+          "rating": 3,
+          "comment": "Sleeves are slightly long for my height. Otherwise great shirt."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "56",
+      "title": "Puma Men's Round-Neck T-Shirt",
+      "brand": "Puma",
+      "price": 800,
+      "rating": 4.2,
+      "description": "Casual round-neck T-shirt, 100% cotton, quick-dry fabric, printed logo on front, available in multiple colors.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/3489129/pexels-photo-3489129.jpeg",
+      "reviews": [
+        {
+          "user": "CasualWearUser",
+          "rating": 5,
+          "comment": "Super comfortable for everyday wear. Washes well without shrinking."
+        },
+        {
+          "user": "GymUser",
+          "rating": 4,
+          "comment": "Great for workouts too. The quick-dry fabric wicks sweat effectively."
+        },
+        {
+          "user": "DesignLover",
+          "rating": 4,
+          "comment": "Subtle branding looks stylish without being too flashy."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    },
+    {
+      "id": "57",
+      "title": "Allen Solly Men's Slim Fit Chinos",
+      "brand": "Allen Solly",
+      "price": 1800,
+      "rating": 4.1,
+      "description": "Slim-fit chinos with stretch cotton blend, mid-rise waist, five-pocket design, formal and casual wear.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/1233648/pexels-photo-1233648.jpeg",
+      "reviews": [
+        {
+          "user": "OfficeGoer",
+          "rating": 5,
+          "comment": "Perfect for business casual Fridays. The stretch fabric makes them very comfortable."
+        },
+        {
+          "user": "FitUser",
+          "rating": 4,
+          "comment": "True to size slim fit - not too tight but still looks tailored."
+        },
+        {
+          "user": "ColorUser",
+          "rating": 4,
+          "comment": "Colors are exactly as shown online. Goes well with both formal and casual tops."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "58",
+      "title": "W Women's Printed Kurta",
+      "brand": "W",
+      "price": 1200,
+      "rating": 4.2,
+      "description": "Cotton printed straight Kurta, round neck, 3/4 sleeves, ethnic block print design, knee-length.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/3812433/pexels-photo-3812433.jpeg",
+      "reviews": [
+        {
+          "user": "EthnicWearLover",
+          "rating": 5,
+          "comment": "Beautiful prints and very comfortable cotton fabric. Perfect for Indian summers."
+        },
+        {
+          "user": "OfficeWearUser",
+          "rating": 4,
+          "comment": "Great for casual office wear. The length is just right - not too short or long."
+        },
+        {
+          "user": "ValueBuyer",
+          "rating": 4,
+          "comment": "Good quality for the price. The stitching has held up well after multiple washes."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-15"
+    },
+    {
+      "id": "59",
+      "title": "Aurelia Women's Embroidered Kurta",
+      "brand": "Aurelia",
+      "price": 1500,
+      "rating": 4.3,
+      "description": "Cotton embroidered A-line Kurta, V-neck, full sleeves, intricate embroidery on front panel.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/1488467/pexels-photo-1488467.jpeg",
+      "reviews": [
+        {
+          "user": "WeddingGuest",
+          "rating": 5,
+          "comment": "Got so many compliments at the wedding! The embroidery is exquisite."
+        },
+        {
+          "user": "FitUser",
+          "rating": 4,
+          "comment": "A-line cut is flattering for all body types. The fabric drapes beautifully."
+        },
+        {
+          "user": "QualityBuyer",
+          "rating": 5,
+          "comment": "The embroidery is very well done with no loose threads. Worth the price."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    },
+    {
+      "id": "60",
+      "title": "AND Women's Solid A-line Dress",
+      "brand": "AND",
+      "price": 1800,
+      "rating": 4.4,
+      "description": "Polyester A-line dress, round neck, half sleeves, knee-length, solid color for casual wear.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/1488463/pexels-photo-1488463.jpeg",
+      "reviews": [
+        {
+          "user": "OfficeWearUser",
+          "rating": 5,
+          "comment": "My go-to office dress. Looks professional and is very comfortable for all-day wear."
+        },
+        {
+          "user": "TravelUser",
+          "rating": 4,
+          "comment": "Wrinkle-resistant fabric makes it perfect for travel. Dries quickly too."
+        },
+        {
+          "user": "FitUser",
+          "rating": 4,
+          "comment": "True to size. A-line silhouette is flattering without being too tight."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-13"
+    },
+    {
+      "id": "61",
+      "title": "Calvin Klein Women's Skinny Jeans",
+      "brand": "Calvin Klein",
+      "price": 2500,
+      "rating": 4.5,
+      "description": "Skinny fit stretch denim jeans, mid-rise, five-pocket style, zip fly, classic blue wash.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/1884581/pexels-photo-1884581.jpeg",
+      "reviews": [
+        {
+          "user": "DenimLover",
+          "rating": 5,
+          "comment": "Perfect skinny fit - not too tight but still looks sleek. The stretch is very comfortable."
+        },
+        {
+          "user": "QualityBuyer",
+          "rating": 5,
+          "comment": "CK jeans last forever without losing shape or color. Worth the investment."
+        },
+        {
+          "user": "FitUser",
+          "rating": 4,
+          "comment": "Runs slightly small. Recommend sizing up if between sizes."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-12"
+    },
+    {
+      "id": "62",
+      "title": "Jack & Jones Men's Hoodie",
+      "brand": "Jack & Jones",
+      "price": 1200,
+      "rating": 4.2,
+      "description": "Cotton pullover hoodie, slim fit, kangaroo pocket, drawstring hood, ribbed cuffs and hem.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/3965551/pexels-photo-3965551.jpeg",
+      "reviews": [
+        {
+          "user": "CasualWearUser",
+          "rating": 5,
+          "comment": "My favorite hoodie! The slim fit looks much better than baggy hoodies."
+        },
+        {
+          "user": "WinterUser",
+          "rating": 4,
+          "comment": "Keeps me warm without being too thick. Perfect for mild winters."
+        },
+        {
+          "user": "QualityUser",
+          "rating": 4,
+          "comment": "Holding up well after multiple washes. No pilling or fading yet."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-14"
+    },
+    {
+      "id": "63",
+      "title": "H&M Women's Floral Print Dress",
+      "brand": "H&M",
+      "price": 1500,
+      "rating": 4.3,
+      "description": "Chiffon floral print maxi dress, V-neck, spaghetti straps, flowy silhouette, lined inner.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/3735641/pexels-photo-3735641.jpeg",
+      "reviews": [
+        {
+          "user": "SummerDressLover",
+          "rating": 5,
+          "comment": "Perfect summer dress! Lightweight and breezy. The lining prevents see-through issues."
+        },
+        {
+          "user": "WeddingGuest",
+          "rating": 4,
+          "comment": "Got many compliments at the outdoor wedding. The floral print is beautiful."
+        },
+        {
+          "user": "FitUser",
+          "rating": 4,
+          "comment": "True to size. The flowy cut is flattering for all body types."
+        },
+        {
+          "user": "Critic1",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    },
+    {
+      "id": "64",
+      "title": "Adidas Women's Track Pants",
+      "brand": "Adidas",
+      "price": 2000,
+      "rating": 4.1,
+      "description": "Polyester track pants, slim fit, elastic waistband with drawstring, side pockets, trademark 3-stripes.",
+      "category": "Clothing",
+      "image": "https://images.pexels.com/photos/3965548/pexels-photo-3965548.jpeg",
+      "reviews": [
+        {
+          "user": "GymUser",
+          "rating": 5,
+          "comment": "Perfect for workouts and running. The material wicks sweat away effectively."
+        },
+        {
+          "user": "CasualWearUser",
+          "rating": 4,
+          "comment": "Great for athleisure wear too. Looks stylish with sneakers and a crop top."
+        },
+        {
+          "user": "FitUser",
+          "rating": 4,
+          "comment": "Slim fit is flattering without restricting movement. True to size."
+        },
+        {
+          "user": "Critic1",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic2",
+          "rating": 1,
+          "comment": "Not satisfied — build quality or support let me down."
+        },
+        {
+          "user": "Critic3",
+          "rating": 2,
+          "comment": "Not satisfied — build quality or support let me down."
+        }
+      ],
+      "expectedDelivery": "2025-07-11"
+    }
+  ]
+}

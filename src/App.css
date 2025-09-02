@@ -1,0 +1,55 @@
+body{
+    background-color: #F3F8FF;
+}
+
+.details{
+    display: flex;
+    align-items: center;
+align-content: center;
+    gap:100px;
+}
+.description{
+    width: 100%
+}
+/* .wholediv{
+    margin:250px  auto; 
+    
+} */
+
+.signup{
+    background-color: red;
+}
+.loginpage,.signuppage{
+  width: 50%;
+  border:1px solid red;
+  display: flex;
+  flex-direction: column;
+text-align: center;
+ align-items: center;
+  margin: 250px auto;
+
+}
+.loginbtn{
+
+
+}
+.loginemail,.loginpassword,.signupemail,.signuppassword{
+    width: 100%;
+    border-radius: 10px;
+    padding: 8px;
+    margin-top: 10px;
+}
+.singupdesc{
+width: 70%;
+}
+.singupdetails{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+.forgotpassword{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

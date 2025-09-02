@@ -1,0 +1,32 @@
+.nav{
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: space-evenly;
+
+   width: 100%;
+   
+   
+   
+   
+}
+.navbarnav{
+    background-color: #0056D2;
+    padding: 0;
+}
+ul>li{
+    list-style: none;
+    
+}
+
+.li>a{
+    text-decoration: none;
+    color: white;
+}
+.li>a:hover{
+    text-decoration: underline;
+}
+
+.navtwo{
+padding: 20px;
+}

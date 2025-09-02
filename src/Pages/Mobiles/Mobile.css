@@ -1,0 +1,12 @@
+.sidecheckbox{
+    display: flex;
+    
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    width: 15%;
+}
+.mobilehead{
+  background: linear-gradient(to bottom, #ffffff, #f9fbff);
+}
